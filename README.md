@@ -1,32 +1,72 @@
-# leetcode-solutions
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+<!-- ===================================================================== -->
+<!--                         ANIMATED SVG HEADER                           -->
+<!-- ===================================================================== -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090d16,45:1e293b,100:f59e0b&height=230&section=header&text=LeetCode%20Solutions&fontSize=54&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Daily%20Data%20Structures%20%26%20Algorithms%20Grind%20by%20Raiker&descAlignY=58&descSize=16" width="100%" alt="LeetCode Solutions Header" />
+</div>
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Linked List
-|  |
-| ------- |
-| [0002-add-two-numbers](https://github.com/raikerrr/leetcode-solutions/tree/master/0002-add-two-numbers) |
-## Math
-|  |
-| ------- |
-| [0002-add-two-numbers](https://github.com/raikerrr/leetcode-solutions/tree/master/0002-add-two-numbers) |
-| [0007-reverse-integer](https://github.com/raikerrr/leetcode-solutions/tree/master/0007-reverse-integer) |
-| [0009-palindrome-number](https://github.com/raikerrr/leetcode-solutions/tree/master/0009-palindrome-number) |
-## Recursion
-|  |
-| ------- |
-| [0002-add-two-numbers](https://github.com/raikerrr/leetcode-solutions/tree/master/0002-add-two-numbers) |
-## Array
-|  |
-| ------- |
-| [0088-merge-sorted-array](https://github.com/raikerrr/leetcode-solutions/tree/master/0088-merge-sorted-array) |
-## Two Pointers
-|  |
-| ------- |
-| [0088-merge-sorted-array](https://github.com/raikerrr/leetcode-solutions/tree/master/0088-merge-sorted-array) |
-## Sorting
-|  |
-| ------- |
-| [0088-merge-sorted-array](https://github.com/raikerrr/leetcode-solutions/tree/master/0088-merge-sorted-array) |
-<!---LeetCode Topics End-->
+<!-- ===================================================================== -->
+<!--                         DYNAMIC TYPING SUBTITLE                       -->
+<!-- ===================================================================== -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=F59E0B&center=true&vCenter=true&multiline=false&width=720&height=40&lines=Consistent+Daily+Problem+Solving+%F0%9F%94%A5;Arrays+%E2%80%A2+Trees+%E2%80%A2+DP+%E2%80%A2+Graphs+%E2%80%A2+Sliding+Window;Auto-Updated+on+Every+Git+Push+%E2%9A%A1" alt="Typing SVG" />
+  </a>
+</div>
+
+<br/>
+
+<!-- ===================================================================== -->
+<!--                       AUTO-UPDATED PROGRESS BADGES                    -->
+<!-- ===================================================================== -->
+<!-- LEETCODE-STATS:START -->
+<div align="center">
+
+  ![Total Solved](https://img.shields.io/badge/Total_Solved-0-f59e0b?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0f172a)
+  ![Easy](https://img.shields.io/badge/Easy-0-10b981?style=for-the-badge&labelColor=0f172a)
+  ![Medium](https://img.shields.io/badge/Medium-0-f59e0b?style=for-the-badge&labelColor=0f172a)
+  ![Hard](https://img.shields.io/badge/Hard-0-ef4444?style=for-the-badge&labelColor=0f172a)
+
+</div>
+<!-- LEETCODE-STATS:END -->
+
+<!-- ANIMATED RGB LINE DIVIDER -->
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Divider" />
+</p>
+
+## 🎯 Why This Repository Exists
+
+This repository tracks my daily **LeetCode Data Structures & Algorithms** practice. Every solution is organized by difficulty and topic, complete with clean code and time/space complexity notes—automatically indexed whenever new code is pushed.
+
+> *"Consistency beats intensity. One problem a day compounds into mastery."*
+
+---
+
+## 📊 Live LeetCode Profile Card
+
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/raikerrr?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats Card" />
+</div>
+
+*(Update `raikerrr` in the URL above if your LeetCode username is different!)*
+
+---
+
+## 📂 Folder Convention (For Auto-Updates)
+
+Organize your solutions by difficulty folder using the naming format `0001-problem-name.py` (or `.cpp`, `.java`, `.js`, `.ts`):
+
+```text
+leetcode-solutions/
+├── 📁 Easy/
+│   └── 📄 0001-two-sum.py
+├── 📁 Medium/
+│   └── 📄 0003-longest-substring-without-repeating-characters.py
+├── 📁 Hard/
+│   └── 📄 0042-trapping-rain-water.py
+├── 📁 scripts/
+│   └── 📄 update_readme.py
+├── 📁 .github/workflows/
+│   └── 📄 update-readme.yml
+└── 📄 README.md
