@@ -46,10 +46,10 @@ This repository tracks my daily **LeetCode Data Structures & Algorithms** practi
 ## 📊 Live LeetCode Profile Card
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/raikerrr?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats Card" />
+  <a href="https://leetcode.com/u/raikerrr25/">
+    <img src="https://leetcard.jacoblin.cool/raikerrr25?theme=dark&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats Card" />
+  </a>
 </div>
-
-*(Update `raikerrr` in the URL above if your LeetCode username is different!)*
 
 ---
 
