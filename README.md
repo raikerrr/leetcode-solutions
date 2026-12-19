@@ -83,4 +83,8 @@ leetcode-solutions/
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raikerrr/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0027-remove-element) |
+## String
+|  |
+| ------- |
+| [0006-zigzag-conversion](https://github.com/raikerrr/leetcode-solutions/tree/master/0006-zigzag-conversion) |
 <!---LeetCode Topics End-->
