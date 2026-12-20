@@ -78,6 +78,7 @@ leetcode-solutions/
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/raikerrr/leetcode-solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0027-remove-element) |
+| [0169-majority-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0169-majority-element) |
 ## Two Pointers
 |  |
 | ------- |
@@ -92,8 +93,25 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raikerrr/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0169-majority-element) |
 ## Sliding Window
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raikerrr/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0169-majority-element) |
+## Sorting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
