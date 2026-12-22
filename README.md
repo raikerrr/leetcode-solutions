@@ -90,10 +90,12 @@ leetcode-solutions/
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raikerrr/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0006-zigzag-conversion](https://github.com/raikerrr/leetcode-solutions/tree/master/0006-zigzag-conversion) |
+| [0013-roman-to-integer](https://github.com/raikerrr/leetcode-solutions/tree/master/0013-roman-to-integer) |
 ## Hash Table
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raikerrr/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/raikerrr/leetcode-solutions/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/raikerrr/leetcode-solutions/tree/master/0169-majority-element) |
 ## Sliding Window
 |  |
@@ -119,4 +121,8 @@ leetcode-solutions/
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raikerrr/leetcode-solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Math
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/raikerrr/leetcode-solutions/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
